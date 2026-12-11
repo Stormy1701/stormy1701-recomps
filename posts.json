@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "GT Enhanced 0.9.4: Jukebox, right-hand drive and metric units",
+    "tag": "GT Enhanced",
+    "color": "gt",
+    "text": "Add your European or Japanese disc and their race music plays, with a Jukebox page to pick songs and build a playlist. Japanese and British cars put you in the right-hand seat, Options gains metric units and separate driving and menu controls, and Custom Race has its cars from the very first start.",
+    "link": "https://github.com/Stormy1701/GT-Enhanced/releases/tag/v0.9.4",
+    "linkText": "Read the release notes"
+  },
+  {
     "date": "2026-12-03",
     "title": "Destruction Derby 2 Enhanced is out now",
     "tag": "DD2 Enhanced",
