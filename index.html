@@ -24,6 +24,7 @@
         <span></span><span></span><span></span>
       </button>
       <nav class="nav__links" id="nav-links">
+        <a href="#news">News</a>
         <a href="#gt">GT Enhanced</a>
         <a href="#dd2">DD2 Enhanced</a>
         <a href="#soon">Coming soon</a>
@@ -34,6 +35,17 @@
   </header>
 
   <main>
+
+    <!-- NEWS (filled from posts.json by script.js) -->
+    <section class="section rc-news" id="news">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="eyebrow">Latest news</p>
+          <h2>Announcements</h2>
+        </div>
+        <ol class="posts" id="posts-list" data-limit="3"></ol>
+      </div>
+    </section>
 
     <!-- HEADLINE: GT ENHANCED -->
     <section class="gt-hero" id="gt" style="--c:var(--gt)">
@@ -196,17 +208,6 @@
       </div>
     </section>
 
-    <!-- NEWS (filled from posts.json by script.js) -->
-    <section class="section section--tight" id="news">
-      <div class="wrap">
-        <div class="section__head">
-          <p class="eyebrow">Latest news</p>
-          <h2>Announcements</h2>
-        </div>
-        <ol class="posts" id="posts-list" data-limit="3"></ol>
-      </div>
-    </section>
-
     <!-- HOW -->
     <section class="section rc-how" id="how">
       <div class="wrap">
@@ -282,6 +283,15 @@
       <p class="footer__copy">© <span id="year">2026</span> Stormy1701. Gran Turismo, Destruction Derby, PlayStation, Nintendo and Nintendo 3DS are trademarks of their respective owners. These are unofficial fan projects, not affiliated with or endorsed by those companies, and no games, ROMs or disc images are supplied.</p>
     </div>
   </footer>
+
+  <dialog class="news-dlg" id="news-dlg" aria-labelledby="news-dlg-title">
+    <div class="news-dlg__inner">
+      <button class="news-dlg__close" type="button" aria-label="Close">&times;</button>
+      <p class="post__meta" id="news-dlg-meta"></p>
+      <h2 id="news-dlg-title"></h2>
+      <div class="news-dlg__body" id="news-dlg-body"></div>
+    </div>
+  </dialog>
 
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="i-storm" viewBox="0 0 32 32"><path d="M18.5 2.5 6.5 18h8l-2 11.5L25.5 13h-8.2l1.2-10.5Z" fill="currentColor"/></symbol>

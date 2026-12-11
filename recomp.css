@@ -278,3 +278,37 @@ summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; b
 .post h3 { font-size: 1.15rem; margin: 0 0 .5rem; }
 .post p:not(.post__meta) { color: var(--muted); font-size: .95rem; margin: 0 0 1.2rem; }
 .post .card__link { margin: auto 0 0; }
+
+/* News at the top of the page */
+.rc-news { padding: clamp(36px, 5vw, 56px) 0 clamp(40px, 6vw, 64px); }
+.rc-news .section__head { margin-bottom: 1.5rem; }
+.rc-news h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.post__open { align-self: flex-start; background: none; border: 0; padding: 0; font: inherit; cursor: pointer; }
+
+/* A post, opened on the site */
+.news-dlg {
+  --c: var(--accent);
+  width: min(760px, calc(100% - 2rem)); max-height: min(86vh, 900px); padding: 0; overflow: auto;
+  color: var(--text); background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--c);
+  border-radius: var(--radius); box-shadow: 0 30px 80px rgba(0,0,0,.6);
+}
+.news-dlg::backdrop { background: rgba(5,6,12,.75); backdrop-filter: blur(4px); }
+.news-dlg__inner { position: relative; padding: clamp(1.4rem, 4vw, 2.4rem); }
+.news-dlg h2 { font-size: clamp(1.4rem, 3vw, 1.9rem); margin: 0 2.5rem 1.2rem 0; }
+.news-dlg__close {
+  position: sticky; float: right; top: 0; margin: -.6rem -.6rem 0 0; width: 40px; height: 40px;
+  border: 1px solid var(--line); border-radius: 50%; background: var(--surface-2); color: var(--text);
+  font-size: 1.5rem; line-height: 1; cursor: pointer; z-index: 1;
+}
+.news-dlg__close:hover { border-color: var(--c); }
+.news-dlg__body { color: var(--muted); font-size: .97rem; }
+.news-dlg__body h3, .news-dlg__body h4, .news-dlg__body h5 { color: var(--text); font-size: 1.1rem; margin: 1.8rem 0 .7rem; }
+.news-dlg__body strong { color: var(--text); }
+.news-dlg__body ul, .news-dlg__body ol { padding-left: 1.2rem; margin: 0 0 1rem; }
+.news-dlg__body li { margin: 0 0 .6rem; }
+.news-dlg__body img { width: 100%; height: auto; border-radius: 10px; margin: 0 0 1.4rem; }
+.news-dlg__body a { color: var(--c); }
+.news-dlg__body a:hover { text-decoration: underline; }
+.news-dlg__body code { font-size: .88em; padding: .1em .35em; border-radius: 5px; background: var(--surface-2); color: var(--text); }
+.news-dlg__src { margin-top: 1.8rem; padding-top: 1.2rem; border-top: 1px solid var(--line); font-weight: 600; }
+body:has(.news-dlg[open]) { overflow: hidden; }
