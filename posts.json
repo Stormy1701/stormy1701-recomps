@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "GT Enhanced 0.9.5: two players on a split screen",
+    "tag": "GT Enhanced",
+    "color": "gt",
+    "text": "Plug in a second controller and the 2 Player Battle is yours to play, with an HD HUD on each half of the screen. Special Stage Route 5, Special Stage Route 11 and Autumn Ring run more smoothly, smart AI opponents stop scraping the walls, and a crash now leaves a report to send.",
+    "link": "https://github.com/Stormy1701/GT-Enhanced/releases/tag/v0.9.5",
+    "linkText": "Read the release notes"
+  },
+  {
     "date": "2026-12-11",
     "title": "GT Enhanced 0.9.4: Jukebox, right-hand drive and metric units",
     "tag": "GT Enhanced",
