@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "NewsWire is out now for iPhone and iPad",
+    "tag": "NewsWire",
+    "color": "nw",
+    "text": "A simple, private news reader, free on the App Store. Choose the websites you want to follow and read their latest stories in one place, with no account, no algorithm and no tracking.",
+    "link": "newswire.html",
+    "linkText": "See NewsWire"
+  },
+  {
     "date": "2026-12-17",
     "title": "GT Enhanced 0.9.5: two players on a split screen",
     "tag": "GT Enhanced",

@@ -4,10 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Stormy1701's Recomps</title>
-  <meta name="description" content="Stormy1701's Recomps: classic console games recompiled into native PC games. Gran Turismo Enhanced and Destruction Derby 2 Enhanced (out now) and 3DLand Enhanced (coming soon).">
+  <meta name="description" content="Stormy1701's Recomps: classic console games recompiled into native PC games. Gran Turismo Enhanced and Destruction Derby 2 Enhanced (out now) and 3DLand Enhanced (coming soon). Plus NewsWire, a private news reader for iPhone and iPad.">
   <link rel="icon" href="assets/storm-favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://is1-ssl.mzstatic.com">
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&family=Barlow+Semi+Condensed:ital,wght@1,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="recomp.css">
@@ -24,6 +25,7 @@
         <span></span><span></span><span></span>
       </button>
       <nav class="nav__links" id="nav-links">
+        <a href="#apps">Apps</a>
         <a href="#news">News</a>
         <a href="#gt">GT Enhanced</a>
         <a href="#dd2">DD2 Enhanced</a>
@@ -35,6 +37,31 @@
   </header>
 
   <main>
+
+    <!-- APPS -->
+    <section class="section rc-apps" id="apps">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="eyebrow">Apps</p>
+          <h2>For iPhone and iPad</h2>
+        </div>
+        <article class="app-card">
+          <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/3b/ba/f43bbab7-13bd-8c65-13f4-24088556f4ad/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg" alt="" width="112" height="112">
+          <div class="app-card__body">
+            <div class="rc-proj__meta">
+              <span class="status status--live">Out now</span>
+              <span class="rc-plat">iPhone and iPad · Free</span>
+            </div>
+            <h3><a href="newswire.html">NewsWire</a></h3>
+            <p>A simple, private news reader. Choose the websites you want to follow and see their latest stories in one place, with no algorithm and no tracking.</p>
+          </div>
+          <div class="app-card__cta">
+            <a class="btn btn--nw" href="https://apps.apple.com/app/id6832968365" target="_blank" rel="noopener">Get it on the App Store</a>
+            <a class="btn btn--ghost" href="newswire.html">See NewsWire</a>
+          </div>
+        </article>
+      </div>
+    </section>
 
     <!-- NEWS (filled from posts.json by script.js) -->
     <section class="section rc-news" id="news">
@@ -278,7 +305,7 @@
         <span>Stormy1701's<em>Recomps</em></span>
       </a>
       <nav class="footer__links" aria-label="Footer">
-        <a href="#gt">GT Enhanced</a><a href="#dd2">DD2 Enhanced</a><a href="#soon">3DLand Enhanced</a>
+        <a href="#gt">GT Enhanced</a><a href="#dd2">DD2 Enhanced</a><a href="#soon">3DLand Enhanced</a><a href="newswire.html">NewsWire</a>
       </nav>
       <p class="footer__copy">© <span id="year">2026</span> Stormy1701. Gran Turismo, Destruction Derby, PlayStation, Nintendo and Nintendo 3DS are trademarks of their respective owners. These are unofficial fan projects, not affiliated with or endorsed by those companies, and no games, ROMs or disc images are supplied.</p>
     </div>

@@ -312,3 +312,64 @@ summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; b
 .news-dlg__body code { font-size: .88em; padding: .1em .35em; border-radius: 5px; background: var(--surface-2); color: var(--text); }
 .news-dlg__src { margin-top: 1.8rem; padding-top: 1.2rem; border-top: 1px solid var(--line); font-weight: 600; }
 body:has(.news-dlg[open]) { overflow: hidden; }
+
+/* ============ Apps: NewsWire ============ */
+:root { --nw: #a98bff; --nw-deep: #6633ee; }
+.btn--nw { background: var(--nw-deep); color: #fff; }
+.btn--nw:hover { box-shadow: 0 10px 30px -8px var(--nw-deep); }
+.app-icon { width: 112px; height: 112px; border-radius: 23%; flex: none; }
+
+/* Apps at the top of the home page */
+.rc-apps { padding: clamp(36px, 5vw, 56px) 0 0; }
+.rc-apps .section__head { margin-bottom: 1.5rem; }
+.rc-apps h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.app-card {
+  display: flex; align-items: center; gap: clamp(1.2rem, 3vw, 2.2rem); padding: clamp(1.4rem, 3vw, 2rem);
+  border-radius: var(--radius); background: var(--surface);
+  border: 1px solid color-mix(in srgb, var(--nw) 28%, var(--line));
+}
+.app-card__body { flex: 1; min-width: 0; }
+.app-card .rc-proj__meta { margin-bottom: .7rem; }
+.app-card h3 { font-size: 1.7rem; margin-bottom: .3em; }
+.app-card h3 a:hover { color: var(--nw); }
+.app-card p { color: var(--muted); margin: 0; max-width: 38em; }
+.app-card__cta { display: flex; flex-direction: column; gap: .7rem; flex: none; }
+
+/* NewsWire page */
+.nw { --c: var(--nw); }
+.nw-hero {
+  padding: clamp(48px, 7vw, 88px) 0 clamp(60px, 8vw, 100px);
+  background: radial-gradient(ellipse 60% 80% at 85% 20%, rgba(102,51,238,.28), transparent 70%);
+}
+.nw-hero__inner { display: grid; grid-template-columns: 1fr 1.15fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+.nw-hero .app-icon { margin-bottom: 1.6rem; }
+.nw-hero h1 { font-size: clamp(2.8rem, 6vw, 4.6rem); margin-bottom: .25em; }
+.nw-req { color: var(--muted); font-size: .88rem; margin: 1.2rem 0 0; }
+.nw-phones { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(.6rem, 1.5vw, 1.1rem); }
+.nw-phones img, .nw-pads img { width: 100%; height: auto; background: var(--surface); border: 1px solid var(--line); }
+.nw-phones img { border-radius: clamp(14px, 2vw, 24px); }
+.nw-feats { grid-template-columns: repeat(3, 1fr); margin: 0; }
+.nw-feats li { padding: 1.3rem 1.4rem; font-size: .95rem; }
+.nw-feats b { font-size: 1.08rem; margin-bottom: .4rem; }
+.nw-pads { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; max-width: 940px; margin: 0 auto; }
+.nw-pads img { border-radius: clamp(12px, 2vw, 22px); }
+.nw-privacy {
+  padding: clamp(1.8rem, 5vw, 3.2rem); border-radius: 24px;
+  background: color-mix(in srgb, var(--nw-deep) 14%, var(--surface)); border: 1px solid color-mix(in srgb, var(--nw) 28%, var(--line));
+}
+.nw-privacy p { color: var(--muted); max-width: 42em; }
+
+@media (max-width: 960px) {
+  .nw-hero__inner { grid-template-columns: 1fr; }
+  .nw-phones { max-width: 620px; }
+  .nw-feats { grid-template-columns: 1fr 1fr; }
+  .app-card { flex-wrap: wrap; }
+  .app-card__cta { flex-direction: row; flex-wrap: wrap; width: 100%; }
+}
+@media (max-width: 600px) {
+  .app-card__body { flex-basis: 100%; }
+  .app-card .app-icon { width: 84px; height: 84px; }
+  .nw-feats, .nw-pads { grid-template-columns: 1fr; }
+  .nw-phones { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: -16px; padding-inline: 16px; scroll-padding-inline: 16px; }
+  .nw-phones img { width: 62vw; flex: none; scroll-snap-align: start; }
+}
